@@ -142,15 +142,12 @@ Select **Ao Oni** to launch the game.
 
 The original game uses the following keyboard controls:
 
-| Action | Keyboard |
+| Action | Control |
 |---|---|
-| Movement | Arrow Keys |
-| Cancel / Display Menu | X / Esc / 0 |
-| Select / Inspect | C / Enter / Space |
-| Fullscreen | Alt + Enter |
-| Close Application | Alt + F4 |
-| Return to Title | F12 |
-| Properties | F1 |
+| Movement | D-Pad / Left Analog |
+| Cancel / Display Menu | B |
+| Select / Inspect | A |
+| Close Game | Select + Start |
 
 **Exit shortcut:** Press Select + Start to quit the game and return to EmulationStation.
 
