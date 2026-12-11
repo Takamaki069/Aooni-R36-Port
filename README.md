@@ -22,12 +22,11 @@ The original game was created by noprops, with the English translation provided 
 
 The following hardware and operating system combinations have been tested:
 
-| Device | Operating System | Status |
+| Hardware | Operating System | Status |
 |---|---|---|
-| R36S | (d)Ark4Clone | Tested |
-| R36S | dArkOSen | Tested |
-| R36H Pro Max | (d)Ark4Clone | Tested |
-| R36H Pro Max | dArkOSen | Tested |
+| R36S  | (d)Ark4Clone / dArkOSen | ✅ Tested |
+| R36H Pro Max  | (d)Ark4Clone / dArkOSen | ✅ Tested |
+| Other RK3326-based handhelds | Compatible ArkOS / dArkOS variants | Untested |
 
 ## Requirements
 
