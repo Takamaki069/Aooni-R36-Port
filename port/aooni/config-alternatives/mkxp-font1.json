@@ -1,0 +1,11 @@
+{
+    "fontHeightReporting": 1,
+    "fontOutlineCrop": false,
+    "fontHinting": 0,
+    "enableBlitting": true,
+    "frameSkip": true,
+    "printFPS": true,
+    "smoothScaling": 0,
+    "pathCache": true,
+    "allowSymlinks": true
+}

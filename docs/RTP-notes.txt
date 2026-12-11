@@ -1,0 +1,12 @@
+Ao Oni Game.ini contains:
+RTP1=Standard
+
+mkxp-z will look for the RPG Maker XP "Standard" RTP.
+If assets are missing at runtime, the official free RTP must be provided.
+
+You can:
+1. Install the RTP on a Windows machine and copy the Graphics/Audio/Fonts folders
+   into the mkxp directory (or a path configured in mkxp.json).
+2. Or place the RTP in the location mkxp-z expects for system RTPs.
+
+Many pure-custom games run without RTP; Ao Oni uses some standard assets.
